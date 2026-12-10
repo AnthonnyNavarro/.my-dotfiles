@@ -1,0 +1,19 @@
+[env]
+TERM = "alacritty"
+
+[window]
+dimensions = { columns = 120, lines = 30 }
+decorations = "Full"
+opacity = 0.90
+dynamic_title = false
+decorations_theme_variant = "Dark"
+
+[font]
+normal = {
+  family = "0xProto Nerd Font",
+  style = "Regular"
+}
+size = 10.0
+
+[cursor]
+style = { shape = "Block", blinking = "Off" }
