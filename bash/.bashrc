@@ -30,6 +30,10 @@ alias py='python'
 # run neovim without plugins
 alias vim="nvim --clean"
 
+# Quality of life aliases for tmux
+alias xn="tmux new -s"
+alias xa="tmux attach -t"
+
 # cd to a directory then launch neovim
 cdvim() {
   cd "$1" && nvim .
