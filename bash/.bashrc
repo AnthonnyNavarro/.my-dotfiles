@@ -34,6 +34,9 @@ alias vim="nvim --clean"
 alias xn="tmux new -s"
 alias xa="tmux attach -t"
 
+# Quality of life alias for valgrind
+alias memcheck="valgrind --leak-check=full --show-leak-kinds=all --track-origins=yes -s"
+
 # cd to a directory then launch neovim
 cdvim() {
   cd "$1" && nvim .
