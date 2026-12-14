@@ -28,7 +28,7 @@ alias lgit="lazygit"
 alias py='python'
 
 # run neovim without plugins
-alias vim="nvim --clean"
+alias cvim="nvim --clean"
 
 # Quality of life aliases for tmux
 alias xn="tmux new -s"
