@@ -44,11 +44,14 @@ return {
   --   },
   -- },
   --
-  -- {
-  --   "shaunsingh/nord.nvim",
-  --   lazy = false,
-  --   priority = 1000,
-  -- },
+  {
+    "shaunsingh/nord.nvim",
+    lazy = false,
+    priority = 1000,
+    init = function()
+      vim.g.nord_disable_background = true
+    end,
+  },
   --
   -- {
   --   "nyoom-engineering/oxocarbon.nvim",
@@ -150,20 +153,20 @@ return {
   --   priority = 1000,
   -- },
   --
-
-  {
-    "aidyak/tokusa",
-    priority = 1000,
-    lazy = false,
-    opts = {
-      transparent = true,
-    },
-  },
-
+  --
+  -- {
+  --   "aidyak/tokusa",
+  --   priority = 1000,
+  --   lazy = false,
+  --   opts = {
+  --     transparent = true,
+  --   },
+  -- },
+  --
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "tokusa",
+      colorscheme = "nord",
     },
   },
 }
