@@ -34,6 +34,7 @@ prevPath=(
   "$HOME/.clang-format"
   "$HOME/.config/starship.toml"
   "$HOME/.tmux.conf"
+  "$HOME/.xinitrc"
 )
 newPath=(
   "$HOME/.my-dotfiles/alacritty"
@@ -46,6 +47,7 @@ newPath=(
   "$HOME/.my-dotfiles/clang-format/.clang-format"
   "$HOME/.my-dotfiles/starship/starship.toml"
   "$HOME/.my-dotfiles/tmux/.tmux.conf"
+  "$HOME/.my-dotfiles/xinit/.xinitrc"
 )
 
 for i in "${!prevPath[@]}"; do
