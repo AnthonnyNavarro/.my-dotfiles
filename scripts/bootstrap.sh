@@ -15,8 +15,8 @@ pkgs=(
   ffmpeg fzf gcc git github-cli lazygit librewolf luarocks make man-db
   man-pages neovim nodejs npm picom polybar python-mutagen python-pip
   python-pynvim ripgrep rust starship sxhkd tmux tree-sitter-cli
-  ttf-0xproto-nerd ttf-profont-nerd unzip valgrind wget xorg-server xorg-xinit
-  yt-dlp
+  ttf-0xproto-nerd ttf-iosevka-nerd ttf-iosevkaterm-nerd ttf-profont-nerd unzip
+  valgrind wget xorg-server xorg-xinit yt-dlp
 )
 
 pacman -Syu --needed "${pkgs[@]}"
