@@ -18,6 +18,10 @@ super + Escape
 # bspwm hotkeys
 #
 
+# launch the power menu
+super + q
+  powermenu
+
 # quit/restart bspwm
 super + alt + {q,r}
 	bspc {quit,wm -r}
