@@ -15,6 +15,8 @@ return {
             "--fallback-style=llvm",
           },
         },
+        omnisharp = { enabled = false },
+        csharp_ls = {},
       },
     },
   },
