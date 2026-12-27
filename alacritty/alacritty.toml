@@ -17,3 +17,9 @@ size = 10.0
 
 [cursor]
 style = { shape = "Block", blinking = "Off" }
+
+[colors]
+primary = {
+  background = "#0f1510",
+  foreground = "#d7ffd7"
+}
