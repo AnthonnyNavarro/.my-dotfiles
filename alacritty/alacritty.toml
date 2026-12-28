@@ -23,3 +23,23 @@ primary = {
   background = "#0f1510",
   foreground = "#d7ffd7"
 }
+normal = {
+  black = "#0f1510",
+  red = "#ff6b6b",
+  green = "#8fd39a",
+  yellow = "#ffd166",
+  blue = "#4dabf7",
+  magenta = "#af7fdf",
+  cyan = "#7fdfcf",
+  white = "#d7ffd7",
+}
+bright = {
+  black = "#5f7f62",
+  red = "#ff6b6b",
+  green = "#b7f7c1",
+  yellow = "#dfaf7f",
+  blue = "#4dabf7",
+  magenta = "#ae58f5",
+  cyan = "#7fdfaf",
+  white = "#d7ffd7",
+}
