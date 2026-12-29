@@ -1,27 +1,29 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
+palette = "tokusa"
+
 format = """
-[░▒▓](#a3aed2)\
+[░▒▓](bright_green)\
 $os\
 $username\
-[](bg:#769ff0 fg:#a3aed2)\
+[](bg:green fg:bright_green)\
 $directory\
-[](fg:#769ff0 bg:#394260)\
+[](fg:green bg:comment)\
 $git_branch\
 $git_status\
-[](fg:#394260 bg:#212736)\
+[](fg:comment bg:surface)\
 $nodejs\
 $bun\
 $rust\
 $golang\
 $php\
-[](fg:#212736 bg:#1d2230)\
+[](fg:surface bg:mantle)\
 $time\
-[ ](fg:#1d2230)\
+[ ](fg:mantle)\
 \n$character"""
 
 [directory]
-style = "fg:#e3e5e5 bg:#769ff0"
+style = "fg:base bg:green"
 format = "[ $path ]($style)"
 truncation_length = 3
 truncation_symbol = "…/"
@@ -34,55 +36,55 @@ truncation_symbol = "…/"
 
 [git_branch]
 symbol = ""
-style = "bg:#394260"
-format = '[[ $symbol $branch ](fg:#769ff0 bg:#394260)]($style)'
+style = "bg:comment"
+format = '[[ $symbol $branch ](fg:text bg:comment)]($style)'
 
 [git_status]
-style = "bg:#394260"
-format = '[[($all_status$ahead_behind )](fg:#769ff0 bg:#394260)]($style)'
+style = "bg:comment"
+format = '[[($all_status$ahead_behind )](fg:text bg:comment)]($style)'
 
 [jj_bookmark]
 symbol = ""
-style = "bg:#394260"
-format = '[[ $symbol $bookmark(@$remote)$diverged( \\(+$overflow_count others\\)) ](fg:#769ff0 bg:#394260)]($style)'
+style = "bg:comment"
+format = '[[ $symbol $bookmark(@$remote)$diverged( \\(+$overflow_count others\\)) ](fg:base bg:comment)]($style)'
 
 [jj_status]
-style = "bg:#394260"
-format = '[[($all )](fg:#769ff0 bg:#394260)]($style)'
+style = "bg:comment"
+format = '[[($all )](fg:base bg:comment)]($style)'
 
 [nodejs]
 symbol = ""
-style = "bg:#212736"
-format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+style = "bg:surface"
+format = '[[ $symbol ($version) ](fg:green bg:surface)]($style)'
 
 [bun]
 symbol = ""
-style = "bg:#212736"
-format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+style = "bg:surface"
+format = '[[ $symbol ($version) ](fg:green bg:surface)]($style)'
 
 [rust]
 symbol = ""
-style = "bg:#212736"
-format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+style = "bg:surface"
+format = '[[ $symbol ($version) ](fg:green bg:surface)]($style)'
 
 [golang]
 symbol = ""
-style = "bg:#212736"
-format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+style = "bg:surface"
+format = '[[ $symbol ($version) ](fg:green bg:surface)]($style)'
 
 [php]
 symbol = ""
-style = "bg:#212736"
-format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+style = "bg:surface"
+format = '[[ $symbol ($version) ](fg:green bg:surface)]($style)'
 
 [time]
 disabled = false
 time_format = "%R" # Hour:Minute Format
-style = "bg:#1d2230"
-format = '[[  $time ](fg:#a0a9cb bg:#1d2230)]($style)'
+style = "bg:mantle"
+format = '[[  $time ](fg:green bg:mantle)]($style)'
 
 [os]
-style = "bg:#a3aed2 fg:#090c0c"
+style = "bg:bright_green fg:base"
 format = "[ $symbol ]($style)"
 disabled = false
 
@@ -102,7 +104,7 @@ Amazon = ""
 Android = ""
 AOSC = ""
 Arch = "󰣇"
-Artix = "󰣇"
+Artix = ""
 EndeavourOS = ""
 CentOS = ""
 Debian = "󰣚"
@@ -113,6 +115,21 @@ Void = ""
 
 [username]
 show_always = true
-style_user = "bg:#a3aed2 fg:#090c0c"
-style_root = "bg:#a3aed2 fg:#090c0c"
+style_user = "bg:bright_green fg:base"
+style_root = "bg:bright_green fg:base"
 format = "[$user ]($style)"
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
+vimcmd_symbol = "[❮](bold bright_green)"
+
+[palettes.tokusa]
+base = "#0f1510"
+mantle = "#121a13"
+surface = "#182318"
+comment = "#5f7f62"
+green = "#8fd39a"
+bright_green = "#b7f7c1"
+text = "#d7ffd7"
+red = "#ff6b6b"
