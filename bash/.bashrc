@@ -11,8 +11,7 @@ alias ll='ls -lah'
 PS1='[\u@\h \W]\$ '
 
 # quality of life aliases for pacman
-alias paci="sudo pacman -Sy --needed"
-alias pacu="sudo pacman -Syu"
+alias pac="sudo pacman -Syu --needed"
 alias pacr="sudo pacman -Rns"
 alias pacq="pacman -Qs"
 
