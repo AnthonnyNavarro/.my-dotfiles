@@ -10,7 +10,7 @@ decorations_theme_variant = "Dark"
 
 [font]
 normal = {
-  family = "0xProto Nerd Font",
+  family = "IosevkaTerm Nerd Font",
   style = "Regular"
 }
 size = 10.0
